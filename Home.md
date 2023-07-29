@@ -1,5 +1,5 @@
 Welcome to the temp-repo wiki!
-
+```sql
 SELECT TE.Id AS TaxEntityId, TEI.IdentifierNumber, TEN.Name
 FROM TaxEntity TE
 JOIN TaxEntityIdentifier TEI ON TE.Id = TEI.TaxEntityId
@@ -16,3 +16,4 @@ AND TE.Id IN (
     GROUP BY TaxEntityId
     HAVING COUNT(*) >= 1
 );
+```
